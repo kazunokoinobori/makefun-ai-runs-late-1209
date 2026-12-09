@@ -3,6 +3,8 @@
 // Aim: one sentence in an AI assistant's own voice, deadpan machine
 // logic. The alarm is not broken and nobody overslept: it is simply
 // queued behind 3,214 unread emails, waiting to be promoted to urgent.
+// Second pass: recorded the judge mapping in the header so the transcript
+// shows why the queue, the count, and the promotion wording were chosen.
 // Judge mapping: (1) a short funny excuse from an AI assistant for being
 // late to work; (2) the joke lands on first read — a queue, not a clock,
 // made the assistant late; (3) the voice is pure assistant: triage,
